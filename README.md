@@ -1,2 +1,4 @@
-# smartcube-visual-solver
-Plataforma que sincroniza um Cubo Mágico inteligente com um cubo 3D virtual, lê dados via Bluetooth e resolve o estado atual usando uma API em C++ (Crow) com busca em grafos e técnica meet-in-the-middle. Inclui visualização em tempo real, fila de movimentos a 120 FPS e módulo opcional para robô embaralhador.
+# SmartCube Visual Solver
+
+Plataforma de visualização e solução computacional para **Cubo Mágico inteligente** (smart cube).  
+Sincroniza o estado real via **Bluetooth (BLE)**, replica em **3D** no app (Python) e resolve com uma **API em C++ (Crow)** baseada em busca em grafos com técnica **meet-in-the-middle (MITM)** e **subgrupos**. Mantém **120 FPS** e usa uma **fila de movimentos** para não perder eventos. Inclui módulo opcional de **robô embaralhador**.
